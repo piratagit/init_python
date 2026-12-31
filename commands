@@ -162,3 +162,22 @@ zip > combina 2 listad
 zpi([1, 2, 3],[4, 5, 6])
 >> [(1, 4),(2, 5),(3, 6)]
 
+=== os
+
+import os
+os.getcwd() current directory
+os.chdir() muda diretorio
+os.mkdir() cria diretorio
+os.rename() renomeia ou move arquivo
+os.makedirs() cria diretorio e sua arvore
+os.rremove() remove arquivo
+os.rmdir() remove diretorio
+
+import os.path
+os.path.isdir() é um diretorio?
+os.path.isfile() é um arquivo?
+os.path.existis() verifica se existe
+
+
+
+
