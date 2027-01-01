@@ -178,6 +178,15 @@ os.path.isdir() é um diretorio?
 os.path.isfile() é um arquivo?
 os.path.existis() verifica se existe
 
+sys.argv[1] > tras os argumentos passados ao chamado o programa, como diretorios.py "/home"
 
+=== Datetime
+
+import datetime
+datetime.date.today() > datetime.date(2027-01-01)
+datetime.datetime.now().time() > datetime.time(13, 45, 26, 437575)
+momento.datetime.now() monento.isoformat() > '2027-01-01T13:46:17.94101'
+
+data = datetime.date(year = 2027, month = 01, day = 01)
 
 
